@@ -1,6 +1,6 @@
-# 📍 HBT Routing System - Hệ Thống Tìm Đường Thông Minh Quận Hai Bà Trưng trong trường hợp bất lợi
+# HBT Routing System - Hệ Thống Tìm Đường Thông Minh Quận Hai Bà Trưng trong trường hợp bất lợi
 
-## 🏗 Cấu Trúc Dự Án (Project Structure)
+##  Cấu Trúc Dự Án (Project Structure)
 
 ```text
 hbt-routing-system/
@@ -40,8 +40,9 @@ hbt-routing-system/
 ├── requirements.txt            # Danh sách thư viện Python cần thiết (FastAPI, Uvicorn, v.v.)
 └── README.md                   # Tài liệu hướng dẫn dự án
 ```
-
-Hướng dẫn chạy dự án:  
+```text
+ 
+## Hướng dẫn chạy dự án:  
 B1 :Cài đặt môi trường ảo: python -m venv venv  
    :Kích hoạt môi trường: venv\Scripts\activate  
  +) Nếu có lỗi không cho phép kích hoạt venv trên Windows PowerShell:  
