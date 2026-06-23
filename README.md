@@ -40,7 +40,6 @@ hbt-routing-system/
 ├── requirements.txt            # Danh sách thư viện Python cần thiết (FastAPI, Uvicorn, v.v.)
 └── README.md                   # Tài liệu hướng dẫn dự án
 ```
-```text
  
 ## Hướng dẫn chạy dự án:  
 B1 :Cài đặt môi trường ảo: python -m venv venv  
